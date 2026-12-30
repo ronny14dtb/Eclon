@@ -1,0 +1,15 @@
+# Archivos generados por Python
+__pycache__/
+*.py[cod]
+
+# Claves secretas y entorno local
+.env
+venv/
+.venv/
+
+# Datos privados y base de datos vectorial local
+memoria_db/
+data/
+
+# Carpeta interna de VS Code / GitHub Modernize
+.github/
